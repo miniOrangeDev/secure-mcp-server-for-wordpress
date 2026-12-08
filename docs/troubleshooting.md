@@ -15,6 +15,7 @@ If you'd rather read first, find what you're seeing below.
 - **The site isn't public.** AI apps run on the internet and can't reach a site on your own computer (`localhost`) or behind a company network. The plugin shows a warning if it detects this.
 - **The address isn't HTTPS, or the certificate has a problem.** Open your site in a private browser window. The address should start with `https://` and show no security warning. If it does, renew the certificate in your hosting panel (usually under *SSL* or *Security*).
 - **A firewall or security plugin is blocking the connection.** See [below](#a-firewall-or-security-plugin-is-blocking-the-connection).
+- **The REST API is limited to signed-in users.** Plugins such as Password Protected, Force Login and Disable REST API do this. From version 1.5.12 the plugin can still link to the miniOrange MCP Gateway on such sites. If it can't, update the plugin first.
 - **The site is down or showing an error.** Fix the site first, then try again.
 
 ## Connected, but the AI sees no tools (or fewer than expected)
@@ -125,7 +126,7 @@ In WordPress, **Secure MCP Server → Connect to AI** has the steps for each app
 
 ## The AI was disconnected
 
-Remove the connector in your AI app and add it again to sign in fresh. If you **revoked** access in **AI Agents**, this is expected. Just connect again when you're ready.
+Remove the connector in your AI app and add it again to sign in fresh. If you **revoked** access in **AI Agents** or on the **Connections** page, this is expected. Just connect again when you're ready.
 
 ---
 

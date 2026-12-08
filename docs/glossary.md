@@ -15,7 +15,7 @@ Plain-language meanings of the terms you'll see in the plugin and these guides.
 | **miniOrange Gateway** | The connection point AI apps use to reach your site: `https://gateway.miniorange.ai/v2/mcp`. It passes requests along to your site and applies rate limits. |
 | **Connection URL** | The address you paste into your AI app: `https://gateway.miniorange.ai/v2/mcp`. It's the same for everyone. |
 | **OAuth 2.1 / PKCE** | The secure sign-in method used to connect. It works like "Sign in with Google": you log in on your own site and approve access, and the AI app never sees your password. |
-| **Revoke** | Cut off an AI app's access immediately. |
+| **Revoke** | Cut off an AI app's access immediately, for one person, a selection or everyone, from the **Connections** page. |
 | **Activity Log** | The record of every action an AI took (or tried to take) on your site. |
 | **REST API** | The standard way WordPress and its plugins share data with other software. With *Governed REST API access*, the AI can use other plugins' REST APIs under your permissions. |
 | **Page lock** | A safety check that stops the AI from overwriting a page that was changed after the AI last read it. |

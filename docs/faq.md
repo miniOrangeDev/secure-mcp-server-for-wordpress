@@ -38,7 +38,7 @@ Theme changes never go straight to your live site. They go into a draft, are che
 - **The activity log** shows exactly what happened.
 
 ### How do I stop an AI's access?
-Click **Revoke** in **AI Agents**. Access ends immediately. You can also pause an agent or switch off any individual tool.
+Open the **Connections** page to see who has an AI app connected, then revoke one person, a selection of people, or everyone. Access ends immediately. You can also click **Revoke** in **AI Agents**, pause an agent, or switch off any individual tool.
 
 ### Does my data go through a third party?
 The tools run, and every permission is checked, on your own WordPress site. Your AI app's requests pass through the **miniOrange Gateway** (`gateway.miniorange.ai`) on their way to your site. Sign-in happens on your own WordPress login page.
@@ -70,7 +70,7 @@ Yes. It can set or remove your logo and site icon from the media library or a we
 Yes. It can crop (by shape, such as 16:9 or square, keeping the part you name), rotate, flip and resize, either as a new image or in place with the original kept. It can restore an original and make missing image sizes. It can also give you an upload link to add a file yourself, which works only for your account.
 
 ### Can it use my other plugins?
-Yes. With **Governed REST API access**, the AI can use the REST API of almost any plugin, such as booking, membership or LMS plugins. It's read-only by default, and you allow writes route by route.
+Yes. With **Governed REST API access**, the AI can use the REST API of almost any plugin, such as booking, membership or LMS plugins. It's read-only by default, and you allow writes route by route. A wildcard grant such as `GET /wp/v2/*` never reaches users, settings, plugins or themes: those need a grant that names the route.
 
 ### Does it work on WordPress multisite?
 Yes. **Network Admin → Secure MCP Server** lists every site on the network with a link to its settings. Plugin tools are offered only to people who can manage plugins for the network, and the AI can't look up users who don't belong to the site it's working on.

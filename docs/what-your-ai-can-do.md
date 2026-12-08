@@ -72,7 +72,7 @@ Pages made with the normal WordPress block editor use the **Block editor** tools
 
 ## Security and backups (Wordfence and UpdraftPlus)
 
-These tools only appear when the plugin is installed and active.
+These tools only appear when the plugin is installed and active. They are for administrators only, ask for confirmation before every change, and never return server paths, credentials or remote storage details. The AI can't block the address you're connecting from, the server's own addresses or the miniOrange MCP Gateway.
 
 **Wordfence Security: 17 tools.** Check Wordfence's status and firewall summary, start a scan and follow it, list scan issues and mark one resolved, and review live traffic, failed logins, attack statistics and which users have two-factor sign-in. Block or unblock an IP address, see lockouts and unlock an IP, and view the allowlist.
 
@@ -105,10 +105,11 @@ Four of the 518 tools let the AI use the **REST API** of almost any plugin on yo
 
 You stay in control:
 
-- **Read-only to start.** A new agent can read posts, pages and media. Anything that *changes* data needs your permission.
+- **Read-only to start.** A new agent can read posts, pages and media. Anything that *changes* data needs your permission. Each role's default read access shows on the **REST API** tab, where you can remove it.
+- **Wildcards stop short of sensitive routes.** A grant such as `GET /wp/v2/*` never reaches users, settings, plugins or themes. Those need a grant that names the route.
 - **A read-only tool.** *Read REST Route* sends only read (GET) requests to the routes you've allowed, so it can never change anything. Agents that could already use REST routes get it automatically.
 - **Route by route.** Allow each route, for reading or writing, per user role.
-- **Global off switches.** Turn off all create, update or delete actions for the whole site in one click.
+- **Global off switches.** Turn off all create, update or delete actions for the whole site in one click. They also cover theme draft publishing, template backup restore and WooCommerce Memberships status changes.
 - **Dangerous actions are always blocked.** Installing or activating plugins and themes, batch requests and blueprint imports can never be allowed this way.
 
 ---

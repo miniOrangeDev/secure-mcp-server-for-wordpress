@@ -8,6 +8,28 @@ The latest version is always on [WordPress.org](https://wordpress.org/plugins/mi
 
 ---
 
+## 1.5.12
+
+**Highlights: a Connections page to see and revoke AI app connections, and fixes so private content only reaches people who can read it**
+
+### Added
+- **Connections page:** see who has an AI app connected, and revoke one person, a selection of people, or everyone.
+
+### Security
+- **Private content stays private.** The AI no longer shows private posts, pages, products and comments, other people's drafts, unpublished items on custom post types, or comments on password-protected posts and editorial notes to people who can't read them. List totals, media and pattern tools, posts linked from ACF fields, and comment pages follow the same rule.
+- **REST route grants are tighter.** A wildcard grant such as `GET /wp/v2/*` no longer reaches users, settings, plugins or themes, which need a grant that names the route. New agents get their default read access per role, so it shows on the REST API tab and can be removed. Existing wildcard grants keep the same access.
+- **The REST write switches now apply everywhere.** Theme draft publishing, template backup restore and WooCommerce Memberships status changes used to ignore them. They now follow them.
+
+### Improved
+- The **Allow access** screen has clearer wording, and its list of abilities fits the window so **Allow access** and **Deny** stay in view.
+- The admin has a refreshed Upgrade button, "No data yet" on Dashboard tiles that have nothing to show, and setup guides for ChatGPT, Claude and Cursor that show your step, wait for the connection and link to the full guide.
+
+### Fixed
+- List pages no longer check every matching post one by one, which was slow on large sites. Comment pages no longer repeat or skip comments or end early.
+- Sites that limit the REST API to signed-in users (Password Protected, Force Login, Disable REST API) can now link to the miniOrange MCP Gateway.
+- WooCommerce order and report tools no longer fail or miscount when the store has refunds.
+- Minor bug fixes.
+
 ## 1.5.11
 
 **Highlights: Wordfence and UpdraftPlus (29 new tools), five more languages, and a tidier admin**
@@ -15,6 +37,7 @@ The latest version is always on [WordPress.org](https://wordpress.org/plugins/mi
 ### Added
 - **Wordfence Security (17 tools):** check Wordfence's status and firewall summary, start a scan and follow it, list scan issues and mark one resolved, and review live traffic, failed logins, attack statistics and two-factor coverage. Block or unblock an IP address, see lockouts and unlock an IP, and view the allowlist. Only offered when Wordfence is active.
 - **UpdraftPlus Backups (12 tools):** see backup history and where each backup was set to be sent, start or cancel a backup (including a labelled backup before a risky change), follow progress and logs, delete a backup, and view or adjust the schedule. Only offered when UpdraftPlus is active.
+- **Built-in safeguards for both:** the Wordfence and UpdraftPlus tools are for administrators only, ask for confirmation before every change, and never return server paths, credentials or remote storage details. The AI can't block the address you're connecting from, the server's own addresses or the miniOrange MCP Gateway.
 - **Russian, Chinese (Simplified) and German:** the admin, the approval screen and the deactivation form follow each person's WordPress language. What the AI sees stays in English.
 - **Windsurf and Codex in the Connect page:** both now have their own tiles and steps.
 - **Helpful links card:** documentation, setup guides, supported abilities, a demo request and support, in one place.

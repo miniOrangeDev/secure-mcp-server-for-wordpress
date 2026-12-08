@@ -37,7 +37,7 @@ Sign-in uses **OAuth 2.1 with PKCE**, the same kind of secure sign-in behind "Si
 - **Agent Registry:** create named agents and, for each WordPress role, tick exactly which tools are allowed. Everything is shown in one grid.
 - **On/off switch for every tool:** turn any tool off for the whole site from the **Abilities** page.
 - **Pause an agent** without losing its settings.
-- **Revoke access instantly:** click **Revoke** and the AI app is cut off straight away.
+- **Revoke access instantly:** the **Connections** page shows who has an AI app connected, and lets you revoke one person, a selection, or everyone. Clicking **Revoke** on an agent works too. The AI app is cut off straight away.
 - **New tools start switched off** when you update the plugin, so nothing new is allowed without your say-so.
 
 **For example:** an Editor's AI can write and publish content but can't install plugins, and a Shop Manager's AI can update orders but can't change site settings.
@@ -71,6 +71,8 @@ The **Dashboard** shows active agents, number of actions, success rate and respo
 - **Dangerous routes are always blocked:** plugin and theme installs and activations can never be granted through the REST API.
 - **SVG files are cleaned:** on sites that accept SVG uploads, SVGs added by the AI have scripts, outside links and CSS that could load files from other sites removed. A drawing built to freeze the browser of whoever opens it is refused.
 - **Theme code needs Theme File Editor permission:** the AI can list, read, search and outline theme files only for people WordPress lets use the Theme File Editor (administrators on a single site, super admins on a multisite network). Sites that switch theme file access off in `wp-config.php` stay switched off.
+- **Private content stays private:** the AI never shows private posts, pages, products and comments, other people's drafts, unpublished items on custom post types, or comments on password-protected posts and editorial notes to someone who can't read them. List totals, media and pattern tools, posts linked from ACF fields and comment pages follow the same rule.
+- **Wildcard REST grants stop short of sensitive routes:** a grant such as `GET /wp/v2/*` never reaches users, settings, plugins or themes. Those need a grant that names the route.
 - **Protected content stays protected:** the content of a password-protected post is shown only to people who can edit it, and revision and autosave history, which holds unpublished edits, needs permission to edit the post.
 - **Code is refused for users who can't add it:** if WordPress doesn't let a user add code such as scripts, iframes or `onclick` handlers, the AI's edits to posts, Elementor pages, custom fields and settings are refused too, and the AI is told why.
 - **Your AI's pass stays private:** the connection token is never sent to other plugins' REST routes.

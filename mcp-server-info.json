@@ -7,8 +7,8 @@
     "website": "https://www.miniorange.com/",
     "supportEmail": "info@xecurify.com"
   },
-  "version": "1.5.11",
-  "lastUpdated": "2026-11-27",
+  "version": "1.5.12",
+  "lastUpdated": "2026-12-04",
   "license": "MIT",
   "summary": "A WordPress plugin that turns a WordPress site into a secure MCP (Model Context Protocol) server, so AI assistants such as Claude, ChatGPT, Cursor and Gemini can read and update the site within role-based permissions set by the site owner.",
   "description": "Secure MCP Server lets AI assistants work on a WordPress site through chat: writing and scheduling posts, editing pages block by block, managing WooCommerce products and orders, updating SEO metadata, editing Elementor, Kadence and Divi layouts, handling form entries, managing menus, widgets, users and settings, and editing themes safely. Unlike plugins that give AI full admin access, every action runs as the WordPress user who approved the connection, is limited to the tools that user's role has been granted in the Agent Registry, is checked against WordPress capabilities, and is recorded in an audit log. No coding is needed to set it up.",
@@ -254,7 +254,7 @@
       "summary": "Through four REST tools, the AI can discover and call any WordPress REST API route, including routes from other plugins, under per-role, per-route permissions.",
       "defaults": "New agents can read core content (posts, pages, media) only; any write needs an explicit per-role grant.",
       "controls": [
-        "Allow each route and method (read or write) per user role.",
+        "Allow each route and method (read or write) per user role. A wildcard grant such as GET /wp/v2/* never reaches users, settings, plugins or themes; those need a grant that names the route.",
         "A read-only Read REST Route tool sends only GET requests to allowed routes; agents that could already call REST routes get it automatically.",
         "Site-wide switches to turn off all create, update or delete REST calls.",
         "Plugin and theme install/activate, batch and blueprint-import routes are always blocked."
@@ -279,6 +279,9 @@
       "SVG files added by AI are cleaned of scripts, outside links and external CSS, and malicious drawings are refused.",
       "Upload links work only for the signed-in user who asked for them.",
       "The AI's connection token is never sent to plugin REST routes, and only signs in as its owner on the MCP endpoint.",
+      "Private posts, pages, products and comments, other people's drafts, unpublished custom post type items, and comments on password-protected posts are shown only to people who can read them.",
+      "A Connections page shows who has an AI app connected and revokes one person, a selection, or everyone.",
+      "Wordfence and UpdraftPlus tools are for administrators only, ask for confirmation before every change, and never return server paths, credentials or remote storage details.",
       "Sign-in codes are sent only to the miniOrange Gateway, never to another address an AI app registers.",
       "Theme file tools need the same permission as the Theme File Editor, and respect DISALLOW_FILE_EDIT and DISALLOW_FILE_MODS.",
       "Password-protected post content is shown only to people who can edit the post, and revisions and autosaves need permission to edit the post.",
