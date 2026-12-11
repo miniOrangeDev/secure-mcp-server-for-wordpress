@@ -38,7 +38,7 @@ Theme changes never go straight to your live site. They go into a draft, are che
 - **The activity log** shows exactly what happened.
 
 ### How do I stop an AI's access?
-Open the **Connections** page to see who has an AI app connected, then revoke one person, a selection of people, or everyone. Access ends immediately. You can also click **Revoke** in **AI Agents**, pause an agent, or switch off any individual tool.
+Open the **Connections** page to see who has an AI app connected, then revoke one person, a selection of people, or everyone. Access ends immediately. A password change also signs a person's AI apps out, unless whoever changed it keeps them connected. You can also click **Revoke** in **AI Agents**, pause an agent, or switch off any individual tool.
 
 ### Does my data go through a third party?
 The tools run, and every permission is checked, on your own WordPress site. Your AI app's requests pass through the **miniOrange Gateway** (`gateway.miniorange.ai`) on their way to your site. Sign-in happens on your own WordPress login page.

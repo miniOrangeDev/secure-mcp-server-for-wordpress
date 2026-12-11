@@ -7,8 +7,8 @@
     "website": "https://www.miniorange.com/",
     "supportEmail": "info@xecurify.com"
   },
-  "version": "1.5.12",
-  "lastUpdated": "2026-12-04",
+  "version": "1.5.13",
+  "lastUpdated": "2026-12-10",
   "license": "MIT",
   "summary": "A WordPress plugin that turns a WordPress site into a secure MCP (Model Context Protocol) server, so AI assistants such as Claude, ChatGPT, Cursor and Gemini can read and update the site within role-based permissions set by the site owner.",
   "description": "Secure MCP Server lets AI assistants work on a WordPress site through chat: writing and scheduling posts, editing pages block by block, managing WooCommerce products and orders, updating SEO metadata, editing Elementor, Kadence and Divi layouts, handling form entries, managing menus, widgets, users and settings, and editing themes safely. Unlike plugins that give AI full admin access, every action runs as the WordPress user who approved the connection, is limited to the tools that user's role has been granted in the Agent Registry, is checked against WordPress capabilities, and is recorded in an audit log. No coding is needed to set it up.",
@@ -280,6 +280,7 @@
       "Upload links work only for the signed-in user who asked for them.",
       "The AI's connection token is never sent to plugin REST routes, and only signs in as its owner on the MCP endpoint.",
       "Private posts, pages, products and comments, other people's drafts, unpublished custom post type items, and comments on password-protected posts are shown only to people who can read them.",
+      "AI apps are signed out when a person's password changes, unless whoever changes it keeps them connected, or when their account is removed. An email or role change keeps them connected.",
       "A Connections page shows who has an AI app connected and revokes one person, a selection, or everyone.",
       "Wordfence and UpdraftPlus tools are for administrators only, ask for confirmation before every change, and never return server paths, credentials or remote storage details.",
       "Sign-in codes are sent only to the miniOrange Gateway, never to another address an AI app registers.",

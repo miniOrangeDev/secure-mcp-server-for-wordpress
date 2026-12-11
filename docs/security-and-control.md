@@ -37,6 +37,7 @@ Sign-in uses **OAuth 2.1 with PKCE**, the same kind of secure sign-in behind "Si
 - **Agent Registry:** create named agents and, for each WordPress role, tick exactly which tools are allowed. Everything is shown in one grid.
 - **On/off switch for every tool:** turn any tool off for the whole site from the **Abilities** page.
 - **Pause an agent** without losing its settings.
+- **Signed out when a password changes:** if a person's password changes, or their account is removed, their AI apps are signed out. Whoever changes the password can choose to keep them connected. An email or role change keeps them connected. A signed-out app connects again once access is approved.
 - **Revoke access instantly:** the **Connections** page shows who has an AI app connected, and lets you revoke one person, a selection, or everyone. Clicking **Revoke** on an agent works too. The AI app is cut off straight away.
 - **New tools start switched off** when you update the plugin, so nothing new is allowed without your say-so.
 
@@ -78,7 +79,7 @@ The **Dashboard** shows active agents, number of actions, success rate and respo
 - **Your AI's pass stays private:** the connection token is never sent to other plugins' REST routes.
 - **Multisite networks are kept apart:** plugin tools are offered only to people who can manage plugins for the network, and users who don't belong to a site can't be looked up from it.
 - **Upload links are personal:** when the AI gives you a link to upload a file, it works only for your account, behind your normal sign-in.
-- **Flags risky grants:** the role grid in **AI Agents** only offers abilities a role can actually use, and flags existing grants a role cannot use so you can turn them off.
+- **Flags risky grants:** the role grid in **AI Agents** only offers abilities a role can actually use, and flags existing grants a role cannot use so you can turn them off. Abilities from WordPress and other plugins show which roles can use them.
 
 ## Business plan extras
 

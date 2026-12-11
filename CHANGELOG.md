@@ -8,6 +8,21 @@ The latest version is always on [WordPress.org](https://wordpress.org/plugins/mi
 
 ---
 
+## 1.5.13
+
+**Highlights: AI apps are signed out when a password changes, and the role grid shows which roles can use abilities from WordPress and other plugins**
+
+### Security
+- **A password change signs AI apps out.** When a person's password changes, or their account is removed, their AI apps are signed out. Whoever changes the password can choose to keep them connected. Changing someone's email or role keeps their AI apps connected. A signed-out app connects again by approving access once more.
+
+### Improved
+- **The role grid is more accurate.** Abilities from WordPress and other plugins now show which roles can use them, instead of looking available to every role.
+
+### Fixed
+- Minor bug fixes.
+
+---
+
 ## 1.5.12
 
 **Highlights: a Connections page to see and revoke AI app connections, and fixes so private content only reaches people who can read it**

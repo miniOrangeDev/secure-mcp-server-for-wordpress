@@ -126,7 +126,7 @@ In WordPress, **Secure MCP Server → Connect to AI** has the steps for each app
 
 ## The AI was disconnected
 
-Remove the connector in your AI app and add it again to sign in fresh. If you **revoked** access in **AI Agents** or on the **Connections** page, this is expected. Just connect again when you're ready.
+Remove the connector in your AI app and add it again to sign in fresh. If you **revoked** access in **AI Agents** or on the **Connections** page, this is expected. Just connect again when you're ready. A person's AI apps are also signed out when their password changes (unless whoever changed it chose to keep them connected) or their account is removed. Approve access once more to reconnect.
 
 ---
 
