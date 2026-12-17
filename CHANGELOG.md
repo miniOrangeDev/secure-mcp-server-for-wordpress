@@ -8,6 +8,27 @@ The latest version is always on [WordPress.org](https://wordpress.org/plugins/mi
 
 ---
 
+## 1.6.0
+
+**Highlights: move your setup to another site with Import / Export, 13 new WooCommerce tools, and new Pro tools for AdRotate, WPCode and WooCommerce store management**
+
+### Added
+- **Import / Export:** move your Secure MCP Server setup to another site, or keep a backup before big changes. You review every change before it is applied, and you can undo the last import. Passwords, client secrets, access tokens and your license key are never written to the file.
+- **13 WooCommerce tools (free):** create, update and delete product variations, and read shipping zones and classes, tax classes and rates, payment gateways and an order's payment details.
+- **WooCommerce Pro tools (11):** bulk price, stock, product, variation and order-status updates, variation generation, shipping zones, tax rates and payment gateways.
+- **AdRotate (17, Pro):** create and schedule adverts, manage groups and read statistics. Works with AdRotate and AdRotate Pro.
+- **WPCode (7, Pro):** read and write snippets, switch them on and off with your approval, and restore earlier versions.
+- **Author option:** the post, page and custom post type tools can now set the author.
+
+### Improved
+- Abilities from other plugins are shown to AI apps more clearly.
+- Theme draft checks are stricter.
+
+### Fixed
+- Minor bug fixes.
+
+---
+
 ## 1.5.13
 
 **Highlights: AI apps are signed out when a password changes, and the role grid shows which roles can use abilities from WordPress and other plugins**

@@ -12,13 +12,13 @@ MCP (Model Context Protocol) is an open standard that lets AI assistants use too
 No. You install the plugin, tick which tools to allow, and connect your AI app by clicking through a few screens. See [Getting started](getting-started.md).
 
 ### Is it free?
-Yes. The plugin is free on [WordPress.org](https://wordpress.org/plugins/miniorange-secure-mcp-server/) with all 518 tools, role permissions, secure sign-in and the activity log. The paid **Pro** plan adds 254 more tools for 39 plugin integrations and bulk media, including Divi, and the **Business** plan adds human approval and data-masking rules on top. [See pricing](https://plugins.miniorange.com/mcp-server-ai-policy-enforcement-wordpress#pricing).
+Yes. The plugin is free on [WordPress.org](https://wordpress.org/plugins/miniorange-secure-mcp-server/) with all 531 tools, role permissions, secure sign-in and the activity log. The paid **Pro** plan adds 289 more tools for 42 plugin integrations and bulk media, including Divi, and the **Business** plan adds human approval and data-masking rules on top. [See pricing](https://plugins.miniorange.com/mcp-server-ai-policy-enforcement-wordpress#pricing).
 
 ### Which AI apps work with it?
 Claude, ChatGPT, Gemini, Grok, Cursor, Codex, Windsurf, Antigravity, Perplexity, Gemini CLI, VS Code, Claude Code and any other app that supports remote MCP servers. You can connect several at once. Each app has its own setup guide; see [Getting started](getting-started.md#step-3-connect-your-ai-app).
 
 ### How many tools are there?
-518 in the free plan, covering WordPress content, the block editor, menus, widgets, users, settings, theme editing and maintenance, plus WooCommerce, Yoast SEO, Rank Math, Advanced Custom Fields, Elementor, Kadence, Contact Form 7, WPForms, Gravity Forms and Fluent Forms, Wordfence and UpdraftPlus, and four tools for Governed REST API access. The Pro plan adds 254 more for 39 plugin integrations, 772 in all. Tools for another plugin only appear when that plugin is active. See [What your AI can do](what-your-ai-can-do.md).
+531 in the free plan, covering WordPress content, the block editor, menus, widgets, users, settings, theme editing and maintenance, plus WooCommerce, Yoast SEO, Rank Math, Advanced Custom Fields, Elementor, Kadence, Contact Form 7, WPForms, Gravity Forms and Fluent Forms, Wordfence and UpdraftPlus, and four tools for Governed REST API access. The Pro plan adds 289 more for 42 plugin integrations, 820 in all. Tools for another plugin only appear when that plugin is active. See [What your AI can do](what-your-ai-can-do.md).
 
 ## Safety
 
@@ -40,13 +40,17 @@ Theme changes never go straight to your live site. They go into a draft, are che
 ### How do I stop an AI's access?
 Open the **Connections** page to see who has an AI app connected, then revoke one person, a selection of people, or everyone. Access ends immediately. A password change also signs a person's AI apps out, unless whoever changed it keeps them connected. You can also click **Revoke** in **AI Agents**, pause an agent, or switch off any individual tool.
 
+### Can I move my setup to another site?
+
+Yes. Use **Import / Export** to save your agents, permissions and settings to a file and bring them into another site. You review every change before it is applied, and you can undo the last import. Passwords, client secrets, access tokens and your license key are never included.
+
 ### Does my data go through a third party?
 The tools run, and every permission is checked, on your own WordPress site. Your AI app's requests pass through the **miniOrange Gateway** (`gateway.miniorange.ai`) on their way to your site. Sign-in happens on your own WordPress login page.
 
 ## Features
 
 ### Does it work with WooCommerce?
-Yes. 41 tools cover products, orders, refunds, customers, coupons and sales reports.
+Yes. 54 tools cover products and variations, orders, refunds, customers, coupons, shipping zones, tax rates, payment gateways and sales reports.
 
 ### Does it work with Yoast SEO and Rank Math?
 Yes. The AI can update SEO titles, meta descriptions, focus keywords, schema, social cards, canonicals, robots settings and more.
@@ -55,7 +59,7 @@ Yes. The AI can update SEO titles, meta descriptions, focus keywords, schema, so
 Yes. Elementor (12 tools) and Kadence Blocks (18 tools) are in the free plan. The Pro plan adds Divi 4 and Divi 5 (22 tools), more Elementor Pro tools (16), and Bricks, Beaver Builder, WPBakery, Avada Builder, Breakdance and Oxygen.
 
 ### Which plugins does the Pro plan add?
-254 more tools for 39 plugin integrations and bulk media: Divi 4 and 5, Elementor Pro, Bricks, Beaver Builder, WPBakery, Avada Builder, Breakdance and Oxygen; WooCommerce Subscriptions, Bookings and Memberships, Subscriptions for WooCommerce, Easy Digital Downloads, MemberPress and Paid Memberships Pro; Tutor LMS, LearnDash and LifterLMS; Rank Math SEO, All in One SEO, SEOPress and Yoast SEO Premium; Advanced Custom Fields Pro, Meta Box and JetEngine; WPML, Polylang and TranslatePress; Formidable Forms, Ninja Forms and Forminator; FluentCRM and MailPoet; The Events Calendar, Event Tickets and Events Calendar Pro; Houzez; and WP Rocket. It also adds four media library tools that need no plugin: find media used nowhere on the site and delete it, resize large images in bulk, and set alt text in bulk. Each set only appears when that plugin is active. See the [full list with tool counts](what-your-ai-can-do.md#pro-plan-254-more-tools).
+289 more tools for 42 plugin integrations and bulk media: Divi 4 and 5, Elementor Pro, Bricks, Beaver Builder, WPBakery, Avada Builder, Breakdance and Oxygen; WooCommerce (bulk updates, variations, shipping, tax and payment gateways), WooCommerce Subscriptions, Bookings and Memberships, Subscriptions for WooCommerce, Easy Digital Downloads, MemberPress and Paid Memberships Pro; Tutor LMS, LearnDash and LifterLMS; Rank Math SEO, All in One SEO, SEOPress and Yoast SEO Premium; Advanced Custom Fields Pro, Meta Box and JetEngine; WPML, Polylang and TranslatePress; Formidable Forms, Ninja Forms and Forminator; FluentCRM and MailPoet; The Events Calendar, Event Tickets and Events Calendar Pro; Houzez; AdRotate; WPCode; and WP Rocket. It also adds four media library tools that need no plugin: find media used nowhere on the site and delete it, resize large images in bulk, and set alt text in bulk. Each set only appears when that plugin is active. See the [full list with tool counts](what-your-ai-can-do.md#pro-plan-289-more-tools).
 
 ### Can the AI edit just one part of a page?
 Yes. For block-editor pages it can change a single heading, paragraph or button and leave every other block exactly as it was. In Elementor it can change one line of code in a large HTML widget, or one sentence in a long text block, without resending the whole widget. It can also find and replace one sentence inside a post or setting.

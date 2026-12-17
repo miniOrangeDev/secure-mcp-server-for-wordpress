@@ -88,6 +88,10 @@ The **Dashboard** shows active agents, number of actions, success rate and respo
 
 [See plans and pricing](https://plugins.miniorange.com/mcp-server-ai-policy-enforcement-wordpress#pricing)
 
+## Moving your setup to another site
+
+**Import / Export** lets you move your agents, permissions and settings to another site, or keep a backup before big changes. You review every change before it is applied, and you can undo the last import. Passwords, client secrets, access tokens and your license key are never written to the file.
+
 ## Where does my data go?
 
 **If you send feedback when you deactivate the plugin,** it no longer includes your agents, connected apps or role permissions. It says how long the plugin has been active on your site.

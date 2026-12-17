@@ -4,7 +4,7 @@
 
 [![WordPress plugin version](https://img.shields.io/wordpress/plugin/v/miniorange-secure-mcp-server?label=WordPress.org)](https://wordpress.org/plugins/miniorange-secure-mcp-server/)
 [![Requires WordPress](https://img.shields.io/badge/WordPress-6.9%2B-21759b)](https://wordpress.org/plugins/miniorange-secure-mcp-server/)
-[![Tools](https://img.shields.io/badge/AI%20tools-518%20free%20%7C%20772%20with%20Pro-6c47ff)](docs/what-your-ai-can-do.md)
+[![Tools](https://img.shields.io/badge/AI%20tools-531%20free%20%7C%20820%20with%20Pro-6c47ff)](docs/what-your-ai-can-do.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 [Install free from WordPress.org](https://wordpress.org/plugins/miniorange-secure-mcp-server/) ·
@@ -90,7 +90,7 @@ It is the same for every site. The app will then ask for your site's address, an
 
 ## What your AI can do
 
-**518 tools** in the free plan (**772** with Pro) covering the parts of WordPress people use most. Tools for other plugins only appear when that plugin is installed on your site.
+**531 tools** in the free plan (**820** with Pro) covering the parts of WordPress people use most. Tools for other plugins only appear when that plugin is installed on your site.
 
 | Area | Examples |
 |---|---|
@@ -109,7 +109,7 @@ It is the same for every site. The app will then ask for your site's address, an
 | **Forms** | Contact Form 7, WPForms, Gravity Forms, Fluent Forms, including CSV export of entries |
 | **Custom fields** | Advanced Custom Fields (ACF), custom post types |
 | **Other plugins** | Four REST tools let the AI use the REST API of almost any other plugin, under the same permissions |
-| **More plugins (Pro)** | 254 more tools for 39 plugin integrations and bulk media: Divi, Elementor Pro, Bricks, WooCommerce Subscriptions, LearnDash, Tutor LMS, WPML and more |
+| **More plugins (Pro)** | 289 more tools for 42 plugin integrations and bulk media: Divi, Elementor Pro, Bricks, WooCommerce Subscriptions, LearnDash, Tutor LMS, WPML and more |
 
 See the full list and more example prompts: [What your AI can do](docs/what-your-ai-can-do.md)
 
@@ -117,10 +117,10 @@ See the full list and more example prompts: [What your AI can do](docs/what-your
 
 | Feature | Free | Pro | Business |
 |---|:---:|:---:|:---:|
-| 518 AI tools (including 4 REST tools), Agent Registry, role permissions | ✅ | ✅ | ✅ |
+| 531 AI tools (including 4 REST tools), Agent Registry, role permissions | ✅ | ✅ | ✅ |
 | Secure sign-in, activity log, troubleshooting | ✅ | ✅ | ✅ |
 | Governed REST API access to other plugins | ✅ | ✅ | ✅ |
-| 254 more AI tools for 39 plugin integrations and bulk media (772 in all), including Divi 4 and 5, Elementor Pro, WooCommerce Subscriptions, LearnDash, Tutor LMS, WPML and more ([full list](docs/what-your-ai-can-do.md#pro-plan-254-more-tools)) | | ✅ | ✅ |
+| 289 more AI tools for 42 plugin integrations and bulk media (820 in all), including Divi 4 and 5, Elementor Pro, WooCommerce, AdRotate, WPCode, WooCommerce Subscriptions, LearnDash, Tutor LMS, WPML and more ([full list](docs/what-your-ai-can-do.md#pro-plan-289-more-tools)) | | ✅ | ✅ |
 | Human approval for sensitive actions | | | ✅ |
 | Data rules that hide emails, phone numbers and secrets from the AI | | | ✅ |
 

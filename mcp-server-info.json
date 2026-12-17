@@ -7,8 +7,8 @@
     "website": "https://www.miniorange.com/",
     "supportEmail": "info@xecurify.com"
   },
-  "version": "1.5.13",
-  "lastUpdated": "2026-12-10",
+  "version": "1.6.0",
+  "lastUpdated": "2026-12-17",
   "license": "MIT",
   "summary": "A WordPress plugin that turns a WordPress site into a secure MCP (Model Context Protocol) server, so AI assistants such as Claude, ChatGPT, Cursor and Gemini can read and update the site within role-based permissions set by the site owner.",
   "description": "Secure MCP Server lets AI assistants work on a WordPress site through chat: writing and scheduling posts, editing pages block by block, managing WooCommerce products and orders, updating SEO metadata, editing Elementor, Kadence and Divi layouts, handling form entries, managing menus, widgets, users and settings, and editing themes safely. Unlike plugins that give AI full admin access, every action runs as the WordPress user who approved the connection, is limited to the tools that user's role has been granted in the Agent Registry, is checked against WordPress capabilities, and is recorded in an audit log. No coding is needed to set it up.",
@@ -199,7 +199,7 @@
   ],
 
   "tools": {
-    "total": 518,
+    "total": 531,
     "notes": "Tools for third-party plugins are only offered when that plugin is active on the site. Each tool declares MCP annotations (read-only, destructive, idempotent) and full JSON input/output schemas. Site owners choose which tools each WordPress role may use.",
     "groups": [
       { "group": "Posts & Pages", "count": 56, "summary": "Create, publish, schedule, duplicate, set templates and featured images, trash and restore." },
@@ -218,7 +218,7 @@
       { "group": "Widgets & Sidebars", "count": 8, "summary": "Add, update, move and delete widgets, including block widgets." },
       { "group": "Site Overview", "count": 1, "summary": "Describes how the site is built and which tools the AI may use." },
       { "group": "Governed REST API Access", "count": 4, "summary": "List routes, describe a route, read a route (GET only) and call a route, under per-role, per-route permissions." },
-      { "group": "WooCommerce", "count": 41, "requires": "WooCommerce", "summary": "Products, orders, refunds, customers, coupons and sales reports." },
+      { "group": "WooCommerce", "count": 54, "requires": "WooCommerce", "summary": "Products and variations, orders, refunds, customers, coupons, shipping zones and classes, tax classes and rates, payment gateways and sales reports." },
       { "group": "Advanced Custom Fields", "count": 25, "requires": "Advanced Custom Fields", "summary": "Field values, field groups, repeaters, flexible content, relationships, options pages." },
       { "group": "Yoast SEO & Rank Math", "count": 17, "requires": "Yoast SEO or Rank Math", "summary": "SEO titles, meta descriptions, focus keywords, canonicals, robots, schema, Open Graph and X cards, plus read-only SEO reports that need only permission to read the post." },
       { "group": "Forms & Leads", "count": 54, "requires": "Contact Form 7 (Flamingo), WPForms, Gravity Forms or Fluent Forms", "summary": "Forms, fields and entries, with CSV export; Fluent Forms notifications and confirmations." },
@@ -229,21 +229,23 @@
     ],
     "pro": {
       "plan": "pro",
-      "total": 254,
-      "totalWithFree": 772,
-      "integrations": 39,
+      "total": 289,
+      "totalWithFree": 820,
+      "integrations": 42,
       "notes": "Included in the Pro and Business plans, in addition to the free tools. Each set of tools is only offered when its plugin is active at a supported version.",
       "groups": [
         { "group": "Page builders", "count": 75, "plugins": "Divi 4 (9), Divi 5 (13), Elementor Pro (16), Bricks Builder (8), Beaver Builder (7), WPBakery Page Builder (7), Avada Builder (5), Breakdance (5), Oxygen Builder (5)", "summary": "Read and edit layouts, modules, text, images and styling in each builder." },
-        { "group": "Online store and memberships", "count": 47, "plugins": "WooCommerce Subscriptions (9), Easy Digital Downloads (7), WooCommerce Bookings (7), Subscriptions for WooCommerce by WP Swings (7), MemberPress (6), WooCommerce Memberships (6), Paid Memberships Pro (5)", "summary": "Subscriptions, bookings, memberships, digital downloads and members." },
+        { "group": "Online store and memberships", "count": 58, "plugins": "WooCommerce (11), WooCommerce Subscriptions (9), Easy Digital Downloads (7), WooCommerce Bookings (7), Subscriptions for WooCommerce by WP Swings (7), MemberPress (6), WooCommerce Memberships (6), Paid Memberships Pro (5)", "summary": "Bulk product, stock, price, variation and order updates, shipping, tax and payment gateways, subscriptions, bookings, memberships, digital downloads and members." },
         { "group": "Courses and learning", "count": 26, "plugins": "Tutor LMS (12), LearnDash (9), LifterLMS (5)", "summary": "Read and build courses, lessons and quizzes." },
         { "group": "SEO", "count": 23, "plugins": "Rank Math SEO (8), All in One SEO (5), SEOPress (5), Yoast SEO Premium (5)", "summary": "Advanced SEO settings and SEO reports for each SEO plugin." },
         { "group": "Custom fields and dynamic content", "count": 17, "plugins": "Advanced Custom Fields Pro (7), Meta Box (6), JetEngine (4)", "summary": "Pro field types, field groups and dynamic content." },
+        { "group": "Advertising", "count": 17, "plugins": "AdRotate and AdRotate Pro (17)", "summary": "Create and schedule adverts, manage groups and read statistics." },
         { "group": "Languages", "count": 16, "plugins": "WPML (7), Polylang (5), TranslatePress (4)", "summary": "Manage translations and languages." },
         { "group": "Forms", "count": 13, "plugins": "Formidable Forms (5), Ninja Forms (4), Forminator (4)", "summary": "Forms and entries." },
         { "group": "Email and marketing", "count": 11, "plugins": "FluentCRM (7), MailPoet (4)", "summary": "Contacts, lists and campaigns." },
         { "group": "Events", "count": 10, "plugins": "The Events Calendar (5), Event Tickets (4), Events Calendar Pro (1)", "summary": "Events and tickets." },
         { "group": "Real estate", "count": 8, "plugins": "Houzez (8)", "summary": "Find, create, update and duplicate property listings." },
+        { "group": "Code snippets", "count": 7, "plugins": "WPCode (7)", "summary": "Read and write snippets, switch them on and off with your approval, and restore earlier versions." },
         { "group": "Speed", "count": 4, "plugins": "WP Rocket (4)", "summary": "Cache and performance settings." },
         { "group": "Media library cleanup", "count": 4, "plugins": "Built in, no plugin needed", "summary": "Find media used nowhere on the site and delete it, resize large images in bulk, and set alt text in bulk." }
       ]
@@ -281,6 +283,7 @@
       "The AI's connection token is never sent to plugin REST routes, and only signs in as its owner on the MCP endpoint.",
       "Private posts, pages, products and comments, other people's drafts, unpublished custom post type items, and comments on password-protected posts are shown only to people who can read them.",
       "AI apps are signed out when a person's password changes, unless whoever changes it keeps them connected, or when their account is removed. An email or role change keeps them connected.",
+      "Import / Export moves the plugin setup to another site with a review before anything is applied and an undo for the last import. Passwords, client secrets, access tokens and the license key are never written to the file.",
       "A Connections page shows who has an AI app connected and revokes one person, a selection, or everyone.",
       "Wordfence and UpdraftPlus tools are for administrators only, ask for confirmation before every change, and never return server paths, credentials or remote storage details.",
       "Sign-in codes are sent only to the miniOrange Gateway, never to another address an AI app registers.",
@@ -302,11 +305,11 @@
     {
       "name": "Free",
       "where": "https://wordpress.org/plugins/miniorange-secure-mcp-server/",
-      "includes": ["All 518 tools", "Agent Registry with role-based permissions", "OAuth 2.1 sign-in", "Audit log and dashboard", "Governed REST API access", "Troubleshooting tools"]
+      "includes": ["All 531 tools", "Agent Registry with role-based permissions", "OAuth 2.1 sign-in", "Audit log and dashboard", "Governed REST API access", "Troubleshooting tools"]
     },
     {
       "name": "Pro",
-      "includes": ["Everything in Free", "254 more tools for 39 plugin integrations and bulk media (772 tools in all), including Divi 4 and Divi 5, Elementor Pro, Bricks, WooCommerce Subscriptions, LearnDash, Tutor LMS, WPML and more"]
+      "includes": ["Everything in Free", "289 more tools for 42 plugin integrations and bulk media (820 tools in all), including Divi 4 and Divi 5, Elementor Pro, Bricks, WooCommerce Subscriptions, LearnDash, Tutor LMS, WPML and more"]
     },
     {
       "name": "Business",

@@ -1,10 +1,10 @@
 # What your AI can do
 
-The plugin gives your AI assistant **518 tools**: actions it can take on your WordPress site. You choose which ones each user role can use, and you can switch any of them off.
+The plugin gives your AI assistant **531 tools**: actions it can take on your WordPress site. You choose which ones each user role can use, and you can switch any of them off.
 
-Tools for other plugins (like WooCommerce or Yoast) **only appear if that plugin is installed and active** on your site. The **Pro** plan adds [254 more tools for 39 plugin integrations and bulk media](#pro-plan-254-more-tools).
+Tools for other plugins (like WooCommerce or Yoast) **only appear if that plugin is installed and active** on your site. The **Pro** plan adds [289 more tools for 42 plugin integrations and bulk media](#pro-plan-289-more-tools).
 
-**Jump to:** [Content](#your-content) · [Site management](#site-management) · [Online store](#online-store-woocommerce) · [SEO](#seo-yoast-seo-and-rank-math) · [Page builders](#page-builders) · [Forms](#forms-and-leads) · [Custom fields](#custom-fields-acf) · [Security and backups](#security-and-backups-wordfence-and-updraftplus) · [Pro plan](#pro-plan-254-more-tools) · [Other plugins](#other-plugins-governed-rest-api-access) · [Example prompts](#example-prompts)
+**Jump to:** [Content](#your-content) · [Site management](#site-management) · [Online store](#online-store-woocommerce) · [SEO](#seo-yoast-seo-and-rank-math) · [Page builders](#page-builders) · [Forms](#forms-and-leads) · [Custom fields](#custom-fields-acf) · [Security and backups](#security-and-backups-wordfence-and-updraftplus) · [Pro plan](#pro-plan-289-more-tools) · [Other plugins](#other-plugins-governed-rest-api-access) · [Example prompts](#example-prompts)
 
 ---
 
@@ -35,12 +35,14 @@ Tools for other plugins (like WooCommerce or Yoast) **only appear if that plugin
 
 ## Online store (WooCommerce)
 
-**41 tools.** Run your store by chatting with it:
+**54 tools.** Run your store by chatting with it:
 
 - Create and update **products**, attributes, categories and tags, including sale prices and sale dates
+- Create, update and delete **product variations**
 - Look up, create and update **orders**, change order status, add notes and issue **refunds**
 - Manage **customers**, see purchase history and customer groups
 - Create and update **coupons**
+- Read **shipping zones and classes**, **tax classes and rates**, **payment gateways** and an order's payment details
 - Get **reports**: sales, orders, products, customers, coupon usage and top sellers
 
 ## SEO (Yoast SEO and Rank Math)
@@ -78,30 +80,32 @@ These tools only appear when the plugin is installed and active. They are for ad
 
 **UpdraftPlus Backups: 12 tools.** See backup history and where each backup was set to be sent, start or cancel a backup (including a labelled backup before a risky change), follow progress and logs, delete a backup, and view or adjust the schedule.
 
-## Pro plan: 254 more tools
+## Pro plan: 289 more tools
 
-The **Pro** and **Business** plans add **254 tools** on top of the 518 above, so the AI can work with many more plugins. Like the other plugin tools, each plugin's set **only appears when that plugin is installed and active** on your site, at a version the tools were written for. The four media library tools need no plugin.
+The **Pro** and **Business** plans add **289 tools** on top of the 531 above, so the AI can work with many more plugins. Like the other plugin tools, each plugin's set **only appears when that plugin is installed and active** on your site, at a version the tools were written for. The four media library tools need no plugin.
 
 | Area | Plugins | Tools |
 |---|---|---:|
 | **Page builders** | Divi 4 (9), Divi 5 (13), Elementor Pro (16), Bricks Builder (8), Beaver Builder (7), WPBakery Page Builder (7), Avada Builder (5), Breakdance (5), Oxygen Builder (5) | 75 |
-| **Online store and memberships** | WooCommerce Subscriptions (9), Easy Digital Downloads (7), WooCommerce Bookings (7), Subscriptions for WooCommerce by WP Swings (7), MemberPress (6), WooCommerce Memberships (6), Paid Memberships Pro (5) | 47 |
+| **Online store and memberships** | WooCommerce (11), WooCommerce Subscriptions (9), Easy Digital Downloads (7), WooCommerce Bookings (7), Subscriptions for WooCommerce by WP Swings (7), MemberPress (6), WooCommerce Memberships (6), Paid Memberships Pro (5) | 58 |
 | **Courses and learning** | Tutor LMS (12), LearnDash (9), LifterLMS (5) | 26 |
 | **SEO** | Rank Math SEO (8), All in One SEO (5), SEOPress (5), Yoast SEO Premium (5) | 23 |
 | **Custom fields and dynamic content** | Advanced Custom Fields Pro (7), Meta Box (6), JetEngine (4) | 17 |
+| **Advertising** | AdRotate and AdRotate Pro (17): create and schedule adverts, manage groups and read statistics | 17 |
 | **Languages** | WPML (7), Polylang (5), TranslatePress (4) | 16 |
 | **Forms** | Formidable Forms (5), Ninja Forms (4), Forminator (4) | 13 |
 | **Email and marketing** | FluentCRM (7), MailPoet (4) | 11 |
 | **Events** | The Events Calendar (5), Event Tickets (4), Events Calendar Pro (1) | 10 |
 | **Real estate** | Houzez (8) | 8 |
+| **Code snippets** | WPCode (7): read and write snippets, switch them on and off with your approval, and restore earlier versions | 7 |
 | **Speed** | WP Rocket (4) | 4 |
 | **Media library cleanup** | Built in, no plugin needed: find media used nowhere on the site, delete it, resize large images in bulk and set alt text in bulk (4) | 4 |
 
-With the Pro plan that's **772 tools** in all. Human approval and data rules are added by the Business plan. [See plans](../README.md#plans).
+With the Pro plan that's **820 tools** in all. Human approval and data rules are added by the Business plan. [See plans](../README.md#plans).
 
 ## Other plugins: Governed REST API access
 
-Four of the 518 tools let the AI use the **REST API** of almost any plugin on your site, such as a booking, membership or LMS plugin, with no plugin update needed: list routes, describe a route, read a route and call a route.
+Four of the 531 tools let the AI use the **REST API** of almost any plugin on your site, such as a booking, membership or LMS plugin, with no plugin update needed: list routes, describe a route, read a route and call a route.
 
 You stay in control:
 
