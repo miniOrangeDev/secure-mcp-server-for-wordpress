@@ -1,10 +1,10 @@
 # What your AI can do
 
-The plugin gives your AI assistant **531 tools**: actions it can take on your WordPress site. You choose which ones each user role can use, and you can switch any of them off.
+The plugin gives your AI assistant **541 tools**: actions it can take on your WordPress site. You choose which ones each user role can use, and you can switch any of them off.
 
-Tools for other plugins (like WooCommerce or Yoast) **only appear if that plugin is installed and active** on your site. The **Pro** plan adds [289 more tools for 42 plugin integrations and bulk media](#pro-plan-289-more-tools).
+Tools for other plugins (like WooCommerce or Yoast) **only appear if that plugin is installed and active** on your site. The **Pro** plan adds [301 more tools for 43 plugin integrations and bulk media](#pro-plan-301-more-tools).
 
-**Jump to:** [Content](#your-content) · [Site management](#site-management) · [Online store](#online-store-woocommerce) · [SEO](#seo-yoast-seo-and-rank-math) · [Page builders](#page-builders) · [Forms](#forms-and-leads) · [Custom fields](#custom-fields-acf) · [Security and backups](#security-and-backups-wordfence-and-updraftplus) · [Pro plan](#pro-plan-289-more-tools) · [Other plugins](#other-plugins-governed-rest-api-access) · [Example prompts](#example-prompts)
+**Jump to:** [Content](#your-content) · [Site management](#site-management) · [Online store](#online-store-woocommerce) · [SEO](#seo-yoast-seo-and-rank-math) · [Page builders](#page-builders) · [Forms](#forms-and-leads) · [Custom fields](#custom-fields-acf) · [Security and backups](#security-and-backups-wordfence-and-updraftplus) · [Pro plan](#pro-plan-301-more-tools) · [Other plugins](#other-plugins-governed-rest-api-access) · [Example prompts](#example-prompts)
 
 ---
 
@@ -29,6 +29,7 @@ Tools for other plugins (like WooCommerce or Yoast) **only appear if that plugin
 | **Settings, plugins, themes and updates** | 34 | Site title, tagline, homepage, timezone; activate and update plugins; check site health |
 | **Menus and navigation** | 16 | Build menus, add and reorder items, assign menu locations, edit block-theme navigation |
 | **Widgets and sidebars** | 8 | Add, update, move and delete widgets, including block widgets |
+| **Astra theme** | 9 | Change a page's Astra settings, such as its container and sidebar layout and which parts are hidden; edit the Header and Footer Builder and the colour palette in a draft you preview before publishing |
 | **Theme editing** | 41 | Edit templates, global styles, patterns and theme files; set the logo and site icon; change Additional CSS and your theme's Customizer settings. Always in a draft you preview first. Reading theme files needs Theme File Editor permission |
 | **Maintenance** | 8 | Clear caches, refresh permalinks, run scheduled tasks, read the error log |
 | **Site overview** | 1 | Tells the AI how your site is built (theme, page builder, plugins) so it picks the right tools |
@@ -80,9 +81,9 @@ These tools only appear when the plugin is installed and active. They are for ad
 
 **UpdraftPlus Backups: 12 tools.** See backup history and where each backup was set to be sent, start or cancel a backup (including a labelled backup before a risky change), follow progress and logs, delete a backup, and view or adjust the schedule.
 
-## Pro plan: 289 more tools
+## Pro plan: 301 more tools
 
-The **Pro** and **Business** plans add **289 tools** on top of the 531 above, so the AI can work with many more plugins. Like the other plugin tools, each plugin's set **only appears when that plugin is installed and active** on your site, at a version the tools were written for. The four media library tools need no plugin.
+The **Pro** and **Business** plans add **301 tools** on top of the 541 above, so the AI can work with many more plugins. Like the other plugin tools, each plugin's set **only appears when that plugin is installed and active** on your site, at a version the tools were written for. The four media library tools need no plugin.
 
 | Area | Plugins | Tools |
 |---|---|---:|
@@ -94,6 +95,7 @@ The **Pro** and **Business** plans add **289 tools** on top of the 531 above, so
 | **Advertising** | AdRotate and AdRotate Pro (17): create and schedule adverts, manage groups and read statistics | 17 |
 | **Languages** | WPML (7), Polylang (5), TranslatePress (4) | 16 |
 | **Forms** | Formidable Forms (5), Ninja Forms (4), Forminator (4) | 13 |
+| **Themes** | Astra Pro (12): switch Astra Pro modules on and off, and create, edit, publish, duplicate and trash Site Builder layouts (custom headers, footers, hooks, 404 pages and in-content blocks) | 12 |
 | **Email and marketing** | FluentCRM (7), MailPoet (4) | 11 |
 | **Events** | The Events Calendar (5), Event Tickets (4), Events Calendar Pro (1) | 10 |
 | **Real estate** | Houzez (8) | 8 |
@@ -101,11 +103,11 @@ The **Pro** and **Business** plans add **289 tools** on top of the 531 above, so
 | **Speed** | WP Rocket (4) | 4 |
 | **Media library cleanup** | Built in, no plugin needed: find media used nowhere on the site, delete it, resize large images in bulk and set alt text in bulk (4) | 4 |
 
-With the Pro plan that's **820 tools** in all. Human approval and data rules are added by the Business plan. [See plans](../README.md#plans).
+With the Pro plan that's **842 tools** in all. Human approval and data rules are added by the Business plan. [See plans](../README.md#plans).
 
 ## Other plugins: Governed REST API access
 
-Four of the 531 tools let the AI use the **REST API** of almost any plugin on your site, such as a booking, membership or LMS plugin, with no plugin update needed: list routes, describe a route, read a route and call a route.
+Four of the 541 tools let the AI use the **REST API** of almost any plugin on your site, such as a booking, membership or LMS plugin, with no plugin update needed: list routes, describe a route, read a route and call a route.
 
 You stay in control:
 
