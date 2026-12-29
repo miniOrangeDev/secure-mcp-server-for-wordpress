@@ -8,6 +8,25 @@ The latest version is always on [WordPress.org](https://wordpress.org/plugins/mi
 
 ---
 
+## 1.6.1
+
+**Highlights: Astra theme tools, tighter multisite security, and better settings search and ACF user fields**
+
+### Added
+- **9 Astra theme tools (free):** change a page's Astra settings, such as its container and sidebar layout and which parts are hidden, and edit the Header and Footer Builder and the colour palette in a draft you preview before publishing.
+- **Astra Pro tools (12, Pro):** switch Astra Pro modules on and off, and create, edit, publish, duplicate and trash Site Builder layouts (custom headers, footers, hooks, 404 pages and in-content blocks), including where, when and to whom they show.
+
+### Security
+- **Multisite:** only super admins can read the server details and the debug log or change the network's upload settings, and clearing caches on one site leaves the shared object cache alone.
+
+### Improved
+- The settings search and the ACF user field tools.
+
+### Fixed
+- Minor bug fixes.
+
+---
+
 ## 1.6.0
 
 **Highlights: move your setup to another site with Import / Export, 13 new WooCommerce tools, and new Pro tools for AdRotate, WPCode and WooCommerce store management**
