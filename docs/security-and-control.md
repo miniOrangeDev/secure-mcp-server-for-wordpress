@@ -79,7 +79,7 @@ The **Dashboard** shows active agents, number of actions, success rate and respo
 - **Your AI's pass stays private:** the connection token is never sent to other plugins' REST routes.
 - **Multisite networks are kept apart:** plugin tools are offered only to people who can manage plugins for the network, and users who don't belong to a site can't be looked up from it. Only super admins can read the server details and the debug log or change the network's upload settings, and clearing caches on one site leaves the shared object cache alone.
 - **Upload links are personal:** when the AI gives you a link to upload a file, it works only for your account, behind your normal sign-in.
-- **Flags risky grants:** the role grid in **AI Agents** only offers abilities a role can actually use, and flags existing grants a role cannot use so you can turn them off. Abilities from WordPress and other plugins show which roles can use them.
+- **Flags risky grants:** the role grid in **AI Agents** only offers abilities a role can actually use, and flags existing grants a role cannot use so you can turn them off, including abilities that need more than one capability. Abilities from WordPress and other plugins show which roles can use them.
 
 ## Business plan extras
 

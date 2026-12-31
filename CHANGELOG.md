@@ -8,6 +8,20 @@ The latest version is always on [WordPress.org](https://wordpress.org/plugins/mi
 
 ---
 
+## 1.6.2
+
+**Highlights: a more accurate role grid, and improvements to the Yoast SEO tools, theme draft checks and multisite support**
+
+### Improved
+- **The role grid is more accurate** for abilities that need more than one capability.
+- The Yoast SEO tools and the theme draft checks.
+- Multisite support.
+
+### Fixed
+- Minor bug fixes.
+
+---
+
 ## 1.6.1
 
 **Highlights: Astra theme tools, tighter multisite security, and better settings search and ACF user fields**
